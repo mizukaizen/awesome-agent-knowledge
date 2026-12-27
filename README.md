@@ -79,6 +79,7 @@ Testing, benchmarking, and scoring agent performance.
 - [SWE-bench](https://github.com/princeton-nlp/SWE-bench) - Benchmark for evaluating LLMs on real-world software engineering problems.
 - [Braintrust](https://github.com/braintrustdata/braintrust-sdk) - Evaluation, logging, and prompt playground for AI applications.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AISI's framework for evaluating LLM agents on safety-relevant tasks.
+- [Do not count transport failures as authorization denials](https://github.com/AIGovDev/aigov-technical-notes/blob/f1ac2911c23ea0eb96faef5a99d9e42084e533e2/a2a-transport-disposition.md) - Reproducible A2A fixture analysis separating transport refusal, fresh authorization decisions, cached grants and observed effects.
 
 ## MCP Resources
 
